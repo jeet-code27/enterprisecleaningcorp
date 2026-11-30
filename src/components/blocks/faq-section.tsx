@@ -17,6 +17,26 @@ const faqs = [
     answer: <>Yes. Recognized among top commercial cleaning companies and as an experienced industrial cleaning company in Massachusetts, we provide customized <Link href="/office-cleaning" className="text-[#0090c8] font-semibold hover:underline">office cleaning services in Massachusetts</Link>, routine <Link href="/janitorial-services" className="text-[#0090c8] font-semibold hover:underline">commercial janitorial services in Massachusetts</Link>, and specialized high technology janitorial services in massachusetts for cleanrooms, laboratories, and manufacturing facilities, including <Link href="/commercial-cleaning-providence-ri" className="text-[#0090c8] font-semibold hover:underline">high technology janitorial services in Rhode Island</Link>.</>
   },
   {
+    question: "Do you provide school cleaning services in Massachusetts?",
+    answer: <>Yes. We clean classrooms, gyms, offices and municipal buildings on schedules that fit school days and vacations. Learn more about our <Link href="/school-municipal-cleaning-central-ma" className="text-[#0090c8] font-semibold hover:underline">school and municipal cleaning</Link>.</>
+  },
+  {
+    question: "Are you an industrial cleaning company in Massachusetts?",
+    answer: <>Yes. We clean manufacturing plants, labs and warehouses with in-house staff and OSHA-trained supervisors. See our <Link href="/manufacturing-industrial-cleaning-central-ma" className="text-[#0090c8] font-semibold hover:underline">industrial cleaning services</Link>.</>
+  },
+  {
+    question: "Do you offer high-technology janitorial services?",
+    answer: <>Yes. Labs, electronics and engineering sites can use our <Link href="/blog/high-technology-janitorial-services-in-massachusetts" className="text-[#0090c8] font-semibold hover:underline">high-technology janitorial services</Link>, and we also serve high-tech sites in <Link href="/commercial-cleaning-providence-ri" className="text-[#0090c8] font-semibold hover:underline">Rhode Island</Link>.</>
+  },
+  {
+    question: "Do you provide day porter services?",
+    answer: <>Yes. A <Link href="/blog/day-porter-services" className="text-[#0090c8] font-semibold hover:underline">day porter</Link> keeps restrooms, lobbies and break rooms clean during business hours. Many clients combine this with nightly <Link href="/office-cleaning" className="text-[#0090c8] font-semibold hover:underline">office cleaning</Link>.</>
+  },
+  {
+    question: "How do I get a commercial cleaning quote?",
+    answer: <><Link href="/commercial-cleaning-quote" className="text-[#0090c8] font-semibold hover:underline">Request a free on-site walkthrough</Link> or call (508) 304-2369. We review your building, schedule and needs, then send a custom plan.</>
+  },
+  {
     question: "What areas does Enterprise Cleaning serve?",
     answer: <>Enterprise Cleaning Corporation provides commercial cleaning and janitorial services across Worcester and Central Massachusetts, Greater Boston and the I-95/I-495 corridor (including <Link href="/commercial-cleaning-mansfield-ma" className="text-[#0090c8] font-semibold hover:underline">Mansfield, MA</Link>), with service throughout Rhode Island and New Hampshire. Worcester businesses can visit our <Link href="/commercial-cleaning-worcester-ma" className="text-[#0090c8] font-semibold hover:underline">commercial cleaning services in Worcester, MA</Link> page.</>
   },
@@ -62,7 +82,7 @@ const faqs = [
   },
   {
     question: "What's typically included in commercial janitorial service?",
-    answer: "A standard commercial janitorial program covers trash removal, restroom sanitizing and restocking, floor care, breakroom cleaning, dusting, and disinfecting of high-touch surfaces, on a nightly or day-and-night schedule."
+    answer: <>A standard <Link href="/janitorial-services" className="text-[#0090c8] font-semibold hover:underline">commercial janitorial</Link> program covers trash removal, restroom sanitizing and restocking, floor care, breakroom cleaning, dusting, and disinfecting of high-touch surfaces, on a nightly or day-and-night schedule.</>
   },
   {
     question: "Do you provide construction cleaning services for contractors and developers?",
@@ -90,7 +110,7 @@ const faqs = [
   },
   {
     question: "Do you provide commercial cleaning services in Rhode Island?",
-    answer: "Yes. We provide commercial cleaning, janitorial, and emergency cleanup services throughout Rhode Island, including Providence, Cranston, and Pawtucket, in addition to Central Massachusetts and Southern New Hampshire."
+    answer: <>Yes. We provide commercial cleaning, janitorial, and emergency cleanup services throughout Rhode Island, including <Link href="/commercial-cleaning-providence-ri" className="text-[#0090c8] font-semibold hover:underline">Providence</Link>, Cranston, and Pawtucket, in addition to Central Massachusetts and Southern New Hampshire.</>
   }
 ];
 

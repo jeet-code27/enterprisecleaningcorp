@@ -14,6 +14,8 @@ import { TrustedByMarquee } from "@/components/ui/trusted-by-marquee";
 import { AwardsSection } from "@/components/blocks/awards-section";
 import { RailersSponsorship } from "@/components/blocks/railers-sponsorship";
 import { SuccessStoriesSection } from "@/components/blocks/success-stories-section";
+import { IndustriesSection } from "@/components/blocks/industries-section";
+import { RiCtSection } from "@/components/blocks/ri-ct-section";
 import Script from "next/script";
 
 export const metadata: Metadata = {
@@ -97,6 +99,46 @@ const faqSchema = {
     },
     {
       "@type": "Question",
+      "name": "Do you provide school cleaning services in Massachusetts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We clean classrooms, gyms, offices and municipal buildings on schedules that fit school days and vacations. Learn more about our school and municipal cleaning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you an industrial cleaning company in Massachusetts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We clean manufacturing plants, labs and warehouses with in-house staff and OSHA-trained supervisors. See our industrial cleaning services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer high-technology janitorial services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Labs, electronics and engineering sites can use our high-technology janitorial services, and we also serve high-tech sites in Rhode Island."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide day porter services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A day porter keeps restrooms, lobbies and break rooms clean during business hours. Many clients combine this with nightly office cleaning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get a commercial cleaning quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Request a free on-site walkthrough or call (508) 304-2369. We review your building, schedule and needs, then send a custom plan."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "What areas does Enterprise Cleaning serve?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -160,9 +202,11 @@ export default function Home() {
         <GallerySection />
         <EmergencyCTA />
         <HowItWorks />
+        <IndustriesSection />
         <WhyEnterprise />
         <AwardsSection />
         <RailersSponsorship />
+        <RiCtSection />
         <SuccessStoriesSection />
         <GoogleMapSection />
         <FAQSection />

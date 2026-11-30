@@ -85,6 +85,12 @@ export function ServiceAreas() {
           </p>
         </div>
 
+        <p className="text-center text-slate-600 font-medium max-w-3xl mx-auto text-sm md:text-base mb-8">
+          Our home market is{" "}
+          <Link href="/commercial-cleaning-worcester-ma" className="text-[#0090c8] font-bold hover:underline">Worcester</Link>{" "}
+          and Worcester County. We also serve Greater Boston, Western MA, Rhode Island, Southern New Hampshire and Connecticut.
+        </p>
+
         {/* Grid — 2 cols mobile, 3 cols tablet, 5 cols desktop */}
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 md:gap-3">
           {locations.map((loc, idx) => {

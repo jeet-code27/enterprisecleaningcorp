@@ -1,53 +1,57 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
 import { ContainerScroll, CardSticky } from "@/components/ui/cards-stack";
 
-const PROCESS_PHASES = [
+const linkClass = "text-[#0090c8] font-semibold hover:underline";
+
+const PROCESS_PHASES: { id: string; title: string; href: string; description: ReactNode }[] = [
   {
     id: "process-1",
     title: "Janitorial Services",
-    description:
-      "Recurring commercial janitorial programs with comprehensive restroom detailing, high-touch sanitization, and daily restocking built into every route.",
+    href: "/janitorial-services",
+    description: <>Recurring <Link href="/janitorial-services" className={linkClass}>commercial janitorial services in Massachusetts</Link> with restroom detailing, high-touch sanitizing and daily restocking.</>,
   },
   {
     id: "process-2",
     title: "Office Cleaning",
-    description:
-      "Tailored workplace cleaning built around your schedule — including dedicated daytime porters and thorough nightly office cleaning crews.",
+    href: "/office-cleaning",
+    description: <>Tailored <Link href="/office-cleaning" className={linkClass}>office cleaning services in Massachusetts</Link> around your schedule, with nightly crews or a <Link href="/blog/day-porter-services" className={linkClass}>day porter</Link> during business hours.</>,
   },
   {
     id: "process-3",
     title: "Medical Office Cleaning",
-    description:
-      "Clinical-grade cleaning and hospital-standard disinfection for medical offices, outpatient clinics, exam rooms, and healthcare facilities.",
+    href: "/medical-office-cleaning",
+    description: <>Clinical-grade <Link href="/medical-office-cleaning" className={linkClass}>medical office cleaning</Link> and hospital-standard disinfection for clinics, outpatient centers and healthcare facilities.</>,
   },
   {
     id: "process-4",
     title: "Floor Care Services",
-    description:
-      "Professional floor stripping, waxing, buffing, and maintenance using best-in-class methods to keep every surface spotless and long-lasting.",
+    href: "/floor-care-services-central-ma",
+    description: <>Professional <Link href="/floor-care-services-central-ma" className={linkClass}>commercial floor care</Link>: stripping, waxing, buffing and ongoing maintenance for every hard surface.</>,
   },
   {
     id: "process-5",
     title: "Deep Cleaning",
-    description:
-      "Thorough, top-to-bottom deep cleans using professional-grade tools and equipment to eliminate all dust, dirt, and buildup from your premises.",
+    href: "/specialty-cleaning-services-central-ma",
+    description: <>Top-to-bottom <Link href="/specialty-cleaning-services-central-ma" className={linkClass}>commercial deep cleaning</Link> with professional-grade tools and equipment.</>,
   },
   {
     id: "process-6",
     title: "Flood Cleanup",
-    description:
-      "Rapid-response water damage cleanup and remediation to protect your property, remove moisture, and restore your space as quickly as possible.",
+    href: "/emergency-restoration-services-central-ma",
+    description: <><Link href="/emergency-restoration-services-central-ma" className={linkClass}>Emergency commercial cleaning</Link> and flood cleanup, 24/7, with insurance coordination.</>,
   },
   {
     id: "process-7",
     title: "Turnover Cleaning",
-    description:
-      "Comprehensive cleaning and efficient turnover services to get your space ready quickly and professionally — every time.",
+    href: "/turnover-cleaning-central-ma",
+    description: <><Link href="/turnover-cleaning-central-ma" className={linkClass}>Turnover cleaning</Link> that gets vacant space ready for the next tenant, quickly and on time.</>,
   },
   {
     id: "process-8",
     title: "Post Construction",
-    description:
-      "Specialized post-construction cleanup removing debris, dust, and residues so your newly built or renovated space is move-in ready from day one.",
+    href: "/post-construction-cleaning-massachusetts",
+    description: <><Link href="/post-construction-cleaning-massachusetts" className={linkClass}>Post construction cleaning in Massachusetts</Link> that removes debris, dust and residue so the space is move-in ready.</>,
   },
 ];
 
@@ -84,7 +88,9 @@ export const HowItWorks = () => {
             >
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-border/50 pb-6 mb-6">
                 <h3 className="text-2xl sm:text-3xl font-bold tracking-tight">
-                  {phase.title}
+                  <Link href={phase.href} className="hover:text-[#0090c8] transition-colors">
+                    {phase.title}
+                  </Link>
                 </h3>
                 <span className="text-4xl sm:text-5xl font-extrabold text-brand-blue/20">
                   {String(index + 1).padStart(2, "0")}

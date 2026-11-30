@@ -11,6 +11,9 @@ const fadeUp = (delay = 0) => ({
   transition: { duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] as const },
 });
 
+const heroLink =
+  "font-semibold text-white underline decoration-[#00B8FF] decoration-2 underline-offset-4 hover:text-[#00B8FF] transition-colors";
+
 export const Hero = () => {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -92,10 +95,20 @@ export const Hero = () => {
         </motion.div>
 
         {/* Sub-headline */}
-        <motion.p {...fadeUp(0.4)} className="max-w-2xl text-xs sm:text-sm md:text-base text-white/75 mb-8 sm:mb-10 leading-relaxed">
+        <motion.p {...fadeUp(0.4)} className="max-w-2xl text-xs sm:text-sm md:text-base text-white/75 mb-4 leading-relaxed">
           Delivering award-winning <strong>commercial cleaning services</strong>, specialized <strong>office cleaning services in Massachusetts</strong>, and dependable <strong>commercial janitorial services in Massachusetts</strong>. Trusted by{" "}
           <span className="text-white/90 font-medium">Workers Credit Union, APDerm, Shields Healthcare, Capital Group Properties, Millbury Credit Union</span>{" "}
           &amp; 165+ recurring janitorial customers, 500+ yearly projects, and tens of thousands of satisfied clients across the region.
+        </motion.p>
+
+        <motion.p {...fadeUp(0.47)} className="max-w-2xl text-xs sm:text-sm md:text-base text-white/75 mb-8 sm:mb-10 leading-relaxed">
+          Enterprise Cleaning Corporation provides{" "}
+          <Link href="/blog/commercial-cleaning-services-in-massachusetts" className={heroLink}>commercial cleaning services in Massachusetts</Link>, including{" "}
+          <Link href="/office-cleaning" className={heroLink}>office cleaning</Link>,{" "}
+          <Link href="/medical-healthcare-cleaning-central-ma" className={heroLink}>medical cleaning</Link>,{" "}
+          <Link href="/post-construction-cleaning-massachusetts" className={heroLink}>post construction cleaning</Link>, and{" "}
+          <Link href="/manufacturing-industrial-cleaning-central-ma" className={heroLink}>industrial cleaning</Link> plus 24/7{" "}
+          <Link href="/emergency-restoration-services-central-ma" className={heroLink}>emergency cleanup</Link>.
         </motion.p>
 
         {/* CTA Buttons */}

@@ -149,6 +149,15 @@ export function Footer() {
                 <MapPin className="size-5 shrink-0 mt-0.5 text-white" />
                 <span>99 Hartwell Street, Suite B,<br/>West Boylston, MA 01583</span>
               </li>
+              <li className="flex items-start gap-3">
+                <MapPin className="size-5 shrink-0 mt-0.5 text-white" />
+                <span>
+                  Also serving{" "}
+                  <Link href="/commercial-cleaning-providence-ri" className="text-[#FFE800] font-bold hover:underline">Rhode Island</Link>{" "}
+                  and{" "}
+                  <Link href="/best-commercial-cleaning-company-hartford-ct" className="text-[#FFE800] font-bold hover:underline">Hartford, CT</Link>
+                </span>
+              </li>
               <li className="flex flex-col gap-2">
                 <div className="flex items-center gap-3">
                   <Phone className="size-5 shrink-0 text-white" />
