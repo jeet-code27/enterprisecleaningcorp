@@ -37,6 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const serviceRoutes = [
     "/janitorial-services",
     "/office-cleaning",
+    "/day-porter-services-worcester-ma",
     "/medical-office-cleaning",
     "/floor-care-services-central-ma",
     "/specialty-cleaning-services-central-ma",
