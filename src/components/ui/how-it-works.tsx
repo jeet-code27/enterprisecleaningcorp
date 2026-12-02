@@ -15,7 +15,7 @@ const PROCESS_PHASES: { id: string; title: string; href: string; description: Re
     id: "process-2",
     title: "Office Cleaning",
     href: "/office-cleaning",
-    description: <>Tailored <Link href="/office-cleaning" className={linkClass}>office cleaning services in Massachusetts</Link> around your schedule, with nightly crews or a <Link href="/blog/day-porter-services" className={linkClass}>day porter</Link> during business hours.</>,
+    description: <>Tailored <Link href="/office-cleaning" className={linkClass}>office cleaning services in Massachusetts</Link> around your schedule, with nightly crews or a <Link href="/day-porter-services-worcester-ma" className={linkClass}>day porter</Link> during business hours.</>,
   },
   {
     id: "process-3",

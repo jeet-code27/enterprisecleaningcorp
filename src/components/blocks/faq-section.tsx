@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     question: "Do you provide day porter services?",
-    answer: <>Yes. A <Link href="/blog/day-porter-services" className="text-[#0090c8] font-semibold hover:underline">day porter</Link> keeps restrooms, lobbies and break rooms clean during business hours. Many clients combine this with nightly <Link href="/office-cleaning" className="text-[#0090c8] font-semibold hover:underline">office cleaning</Link>.</>
+    answer: <>Yes. A <Link href="/day-porter-services-worcester-ma" className="text-[#0090c8] font-semibold hover:underline">day porter</Link> keeps restrooms, lobbies and break rooms clean during business hours. Many clients combine this with nightly <Link href="/office-cleaning" className="text-[#0090c8] font-semibold hover:underline">office cleaning</Link>.</>
   },
   {
     question: "How do I get a commercial cleaning quote?",
