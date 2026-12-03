@@ -45,6 +45,12 @@ const coreServices = [
     icon: Briefcase,
   },
   {
+    title: "Day Porter Services",
+    description: "On-site daytime upkeep for lobbies, restrooms and break rooms.",
+    href: "/day-porter-services-worcester-ma",
+    icon: Clock,
+  },
+  {
     title: "Medical Office Cleaning",
     description: "Clinical-grade cleaning and hospital-standard disinfection.",
     href: "/medical-office-cleaning",
@@ -282,7 +288,7 @@ function DesktopMenu() {
             <h3 className="text-xs font-black uppercase tracking-widest text-[#00B8FF] mb-4 flex items-center gap-2">
               Our Core Services
             </h3>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-3 gap-4">
               {coreServices.map((link) => (
                 <Link key={link.title} href={link.href}>
                   <GridCard className="cursor-pointer hover:border-[#00B8FF]/40 hover:shadow-md transition-all h-full">
