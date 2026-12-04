@@ -612,7 +612,7 @@ export default function FitchburgCityPage() {
               </h2>
               <div className="space-y-4 text-slate-600 font-medium leading-relaxed text-[0.97rem]">
                 <p>
-                  Enterprise Cleaning Corporation has been serving commercial clients across Central Massachusetts for more than two decades, run day to day by owners Steve Buchalter and Julio Biage out of our base in West Boylston.
+                  Enterprise Cleaning Corporation has been serving commercial clients across Central Massachusetts for more than two decades, run day to day by owner Steve Buchalter out of our base in West Boylston.
                 </p>
                 <p>
                   The company has been named a Worcester Business Journal Best of Business winner four times and has held Better Business Bureau accreditation since 2007. We hold a 97% client retention rate, and long term relationships with regional clients like MacIntire Insurance and the Worcester Club reflect that consistency.
@@ -649,7 +649,7 @@ export default function FitchburgCityPage() {
                   </div>
                   <h3 className="text-2xl font-black text-white">97% Client Retention Rate</h3>
                   <p className="text-sm text-slate-300 leading-relaxed">
-                    Long-term commercial partnerships built on direct owner accountability with Steve Buchalter and Julio Biage.
+                    Long-term commercial partnerships built on direct owner accountability with Steve Buchalter.
                   </p>
                 </div>
 
@@ -813,7 +813,7 @@ export default function FitchburgCityPage() {
                 "97% Client Retention",
                 "4× WBJ Best of Business",
                 "Route 2 & Downtown Coverage",
-                "Steve & Julio Owner Oversight"
+                "Direct Owner Oversight"
               ].map(chip => (
                 <span key={chip} className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#0090c8]" />

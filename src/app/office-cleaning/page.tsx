@@ -315,7 +315,7 @@ export default function OfficeCleaningPage() {
                   </div>
                   <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-700 font-medium">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Owners Steve & Julio directly accountable</span>
+                    <span>Owner Steve Buchalter directly accountable</span>
                   </div>
                 </div>
                 <div className="pt-3">
@@ -679,7 +679,7 @@ export default function OfficeCleaningPage() {
 
               <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed">
                 <p>
-                  Enterprise Cleaning Corporation is a locally owned commercial cleaning company headquartered at 99 Hartwell Street in West Boylston, Massachusetts. Owners <strong>Steve Buchalter and Julio Biage</strong> are directly involved in accounts, which is why clients get consistent crews rather than a rotating ticket queue.
+                  Enterprise Cleaning Corporation is a locally owned commercial cleaning company headquartered at 99 Hartwell Street in West Boylston, Massachusetts. Owner <strong>Steve Buchalter</strong> is directly involved in accounts, which is why clients get consistent crews rather than a rotating ticket queue.
                 </p>
                 <p>
                   The company maintains a <strong>97 percent client retention rate</strong>, has won the Worcester Business Journal Best of Business award four times, and has held BBB accreditation since 2007. Clients include MacIntire Insurance and the Worcester Club.

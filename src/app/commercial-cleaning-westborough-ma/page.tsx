@@ -373,7 +373,7 @@ export default function WestboroughCityPage() {
               {
                 icon: ShieldCheck,
                 title: "Direct Owner Accountability",
-                text: "We are not a national franchise that swaps out crews every few months. Enterprise Cleaning is run day to day by owners Steve Buchalter and Julio Biage out of our home base in West Boylston, just up the road from Westborough."
+                text: "We are not a national franchise that swaps out crews every few months. Enterprise Cleaning is run day to day by owner Steve Buchalter out of our home base in West Boylston, just up the road from Westborough."
               },
               {
                 icon: Users,
@@ -675,7 +675,7 @@ export default function WestboroughCityPage() {
               </h2>
               <div className="space-y-4 text-slate-600 font-medium leading-relaxed text-[0.97rem]">
                 <p>
-                  Enterprise Cleaning Corporation has been cleaning commercial buildings across Central Massachusetts for more than two decades. Owners Steve Buchalter and Julio Biage run the company out of West Boylston, and that owner level involvement is a big part of why clients stay.
+                  Enterprise Cleaning Corporation has been cleaning commercial buildings across Central Massachusetts for more than two decades. Owner Steve Buchalter runs the company out of West Boylston, and that owner level involvement is a big part of why clients stay.
                 </p>
                 <p>
                   The company has won the Worcester Business Journal Best of Business award four times, has held Better Business Bureau accreditation since 2007, and works with regional organizations including MacIntire Insurance and the Worcester Club.
@@ -712,7 +712,7 @@ export default function WestboroughCityPage() {
                   </div>
                   <h3 className="text-2xl font-black text-white">Trust Earned Across 20+ Years</h3>
                   <p className="text-sm text-slate-300 leading-relaxed">
-                    Direct executive accountability from Steve Buchalter and Julio Biage on every commercial account.
+                    Direct owner accountability from Steve Buchalter on every commercial account.
                   </p>
                 </div>
 
@@ -945,7 +945,7 @@ export default function WestboroughCityPage() {
                 "97% Client Retention",
                 "4× WBJ Best of Business",
                 "Route 9 & 495 Coverage",
-                "Steve & Julio Owner Supervision"
+                "Direct Owner Supervision"
               ].map(chip => (
                 <span key={chip} className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#0090c8]" />

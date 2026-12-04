@@ -286,7 +286,7 @@ export default function DayPorterWorcesterPage() {
             <div className="space-y-4">
               <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#0090c8]">Day vs. Night</p>
               <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">
-                What a day porter does that a night crew cannot
+                What a Day Porter Does
               </h2>
               <div className="space-y-4 text-slate-600 font-medium leading-relaxed text-[0.97rem]">
                 <p>
@@ -483,7 +483,7 @@ export default function DayPorterWorcesterPage() {
               </h2>
               <div className="space-y-4 text-slate-600 font-medium leading-relaxed text-[0.97rem]">
                 <p>
-                  Enterprise Cleaning Corporation has served Central Massachusetts for 23 years. Owners Steve Buchalter and Julio Biage run the company from West Boylston, a short drive north of Worcester. When you call, you reach the people who run the business.
+                  Enterprise Cleaning Corporation has served Central Massachusetts for 23 years. Owner Steve Buchalter runs the company from West Boylston, a short drive north of Worcester. When you call, you reach the people who run the business.
                 </p>
                 <p>
                   The people who clean your building are our own employees, not subcontractors. That matters for a day porter in particular, because this is the person your staff and clients see every day. Familiar faces notice small problems early, and they take pride in the place.

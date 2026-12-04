@@ -59,7 +59,7 @@ const faqSchema = {
       "name": "Is our cleaning crew made up of your direct employees, or do you use subcontractors?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your account is staffed and managed directly by Enterprise Cleaning. Steve and Julio, the company's owners, are personally involved in staffing and account oversight, so you're not routed through a rotating subcontractor network or a call center."
+        "text": "Your account is staffed and managed directly by Enterprise Cleaning. Owner Steve Buchalter is personally involved in staffing and account oversight, so you're not routed through a rotating subcontractor network or a call center."
       }
     },
     {
@@ -67,7 +67,7 @@ const faqSchema = {
       "name": "How do you keep the same crew on our account instead of rotating staff?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Consistent staffing comes from direct owner involvement. Because Steve and Julio are hands-on with account management, they can address staffing issues quickly instead of letting a crew turn over quietly, which is part of why Enterprise Cleaning maintains a 97% client retention rate."
+        "text": "Consistent staffing comes from direct owner involvement. Because owner Steve Buchalter is hands-on with account management, he can address staffing issues quickly instead of letting a crew turn over quietly, which is part of why Enterprise Cleaning maintains a 97% client retention rate."
       }
     },
     {
@@ -107,7 +107,7 @@ const faqSchema = {
       "name": "How do you handle communication if something comes up outside our regular schedule?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You get a direct line to the people who run the company. With Enterprise Cleaning, you have Steve and Julio's direct contact information, not a ticket number in a franchise system, so issues get addressed by someone who can actually make a decision."
+        "text": "You get a direct line to the people who run the company. With Enterprise Cleaning, you have owner Steve Buchalter's direct contact information, not a ticket number in a franchise system, so issues get addressed by someone who can actually make a decision."
       }
     },
     {
@@ -147,7 +147,7 @@ const faqSchema = {
       "name": "How is Enterprise Cleaning different from a national franchise cleaning company?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a franchise, you're often one account among many routed through a central system. With Enterprise Cleaning, you work directly with owners Steve Buchalter and Julio Biage. The company has more than two decades of experience, has won the Worcester Business Journal Best of Business award four times, and has been BBB accredited since 2007."
+        "text": "With a franchise, you're often one account among many routed through a central system. With Enterprise Cleaning, you work directly with owner Steve Buchalter. The company has more than two decades of experience, has won the Worcester Business Journal Best of Business award four times, and has been BBB accredited since 2007."
       }
     }
   ]
@@ -274,7 +274,7 @@ export default function CommercialCleaningFAQPage() {
               Have More Questions?
             </span>
             <h2 className="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
-              Speak Directly with Owners Steve & Julio
+              Speak Directly with Owner Steve Buchalter
             </h2>
             <p className="text-slate-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
               We provide free, detailed on-site walkthroughs for facilities across Central Massachusetts, Rhode Island, and Southern New Hampshire. Get a custom proposal built around your exact layout, schedule, and security requirements.

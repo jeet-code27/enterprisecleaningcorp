@@ -331,7 +331,7 @@ export default function JanitorialServicesPage() {
                   </div>
                   <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-700 font-medium">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Owners Julio & Steve personally accountable</span>
+                    <span>Owner Steve Buchalter personally accountable</span>
                   </div>
                 </div>
                 <div className="pt-3">
@@ -856,7 +856,7 @@ export default function JanitorialServicesPage() {
                 Enterprise Cleaning Corporation has provided janitorial services across the region for more than two decades from 99 Hartwell Street in West Boylston. The company holds a 97 percent client retention rate, four Worcester Business Journal Best of Business awards, and BBB accreditation since 2007, and works with organizations including MacIntire Insurance and the Worcester Club.
               </p>
               <p className="text-[#FFE800] font-bold pt-2">
-                Owners Steve Buchalter and Julio Biage stay involved in accounts, so you get one accountable point of contact instead of a franchise ticket system.
+                Owner Steve Buchalter stays involved in accounts, so you get one accountable point of contact instead of a franchise ticket system.
               </p>
             </div>
 

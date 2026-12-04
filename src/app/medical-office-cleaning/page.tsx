@@ -860,7 +860,7 @@ export default function MedicalOfficeCleaningPage() {
                   Enterprise Cleaning holds a <strong>97 percent client retention rate</strong>, four Worcester Business Journal Best of Business awards, and BBB accreditation since 2007. Clients include MacIntire Insurance and the Worcester Club.
                 </p>
                 <p>
-                  Owners <strong>Steve Buchalter and Julio Biage</strong> stay involved in accounts personally. For a medical practice, that matters more than it sounds: you are letting a crew into rooms where patient privacy applies, and you want to know who those people are and who is accountable for them. Crews are consistent, background checked, and trained on your specific scope before the first shift.
+                  Owner <strong>Steve Buchalter</strong> stays involved in accounts personally. For a medical practice, that matters more than it sounds: you are letting a crew into rooms where patient privacy applies, and you want to know who those people are and who is accountable for them. Crews are consistent, background checked, and trained on your specific scope before the first shift.
                 </p>
               </div>
 

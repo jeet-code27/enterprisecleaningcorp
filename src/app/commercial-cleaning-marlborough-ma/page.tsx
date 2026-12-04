@@ -617,7 +617,7 @@ export default function MarlboroughCityPage() {
               </h2>
               <div className="space-y-4 text-slate-600 font-medium leading-relaxed text-[0.97rem]">
                 <p>
-                  Enterprise Cleaning Corporation has served businesses across Central Massachusetts for more than two decades, based out of West Boylston and run directly by owners Steve Buchalter and Julio Biage.
+                  Enterprise Cleaning Corporation has served businesses across Central Massachusetts for more than two decades, based out of West Boylston and run directly by owner Steve Buchalter.
                 </p>
                 <p>
                   The company has won the Worcester Business Journal Best of Business award four times and has carried Better Business Bureau accreditation since 2007. We maintain a 97% client retention rate, and clients including MacIntire Insurance and the Worcester Club have worked with us long enough to see that consistency firsthand.
@@ -654,7 +654,7 @@ export default function MarlboroughCityPage() {
                   </div>
                   <h3 className="text-2xl font-black text-white">97% Client Retention Rate</h3>
                   <p className="text-sm text-slate-300 leading-relaxed">
-                    Long-term client partnerships built on direct owner contact with Steve Buchalter and Julio Biage.
+                    Long-term client partnerships built on direct owner contact with Steve Buchalter.
                   </p>
                 </div>
 
@@ -818,7 +818,7 @@ export default function MarlboroughCityPage() {
                 "97% Client Retention",
                 "4× WBJ Best of Business",
                 "I-495 & I-290 Crossway Coverage",
-                "Steve & Julio Owner Oversight"
+                "Direct Owner Oversight"
               ].map(chip => (
                 <span key={chip} className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#0090c8]" />
