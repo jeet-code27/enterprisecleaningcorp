@@ -925,11 +925,11 @@ export default function SuccessStoriesPage() {
                 <ArrowRight className="w-5 h-5" />
               </Link>
               <a
-                href="tel:508-304-2369"
+                href="tel:508-890-1000"
                 className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white/15 text-white font-bold text-base hover:bg-white/25 transition-all text-center border border-white/20"
               >
                 <PhoneCall className="w-5 h-5 text-[#FFE800]" />
-                <span>508-304-2369</span>
+                <span>508-890-1000</span>
               </a>
             </div>
           </div>

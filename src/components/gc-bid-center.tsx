@@ -253,7 +253,7 @@ ${formData.projectNotes || "No additional notes provided"}
       });
 
       if (!response.ok) {
-        throw new Error("Submission failed. Please try again or call us at 508-304-2369.");
+        throw new Error("Submission failed. Please try again or call us at 508-890-1000.");
       }
 
       setSubmitStatus("success");

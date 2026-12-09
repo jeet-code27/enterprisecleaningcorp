@@ -288,11 +288,11 @@ export default function CommercialCleaningFAQPage() {
                 Schedule a Free Walkthrough <ArrowRight className="w-5 h-5" />
               </Link>
               <a
-                href="tel:5083042369"
+                href="tel:5088901000"
                 className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl transition-colors border border-white/20 text-base"
               >
                 <PhoneCall className="w-5 h-5 text-[#FFE800]" />
-                Call (508) 304-2369
+                Call (508) 890-1000
               </a>
             </div>
 

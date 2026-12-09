@@ -81,7 +81,7 @@ export const successStories: SuccessStory[] = [
       name: "Alex Puchulu",
       title: "Director of Sales & Marketing",
       company: "Enterprise Cleaning Corporation",
-      phone: "508-304-2369"
+      phone: "508-890-1000"
     },
     isFeatured: true
   },
@@ -129,7 +129,7 @@ export const successStories: SuccessStory[] = [
       name: "Alex Puchulu",
       title: "Director of Sales & Marketing",
       company: "Enterprise Cleaning Corporation",
-      phone: "508-304-2369"
+      phone: "508-890-1000"
     }
   },
   {
@@ -177,7 +177,7 @@ export const successStories: SuccessStory[] = [
       name: "Alex Puchulu",
       title: "Director of Sales & Marketing",
       company: "Enterprise Cleaning Corporation",
-      phone: "508-304-2369"
+      phone: "508-890-1000"
     }
   },
   {
@@ -224,7 +224,7 @@ export const successStories: SuccessStory[] = [
       name: "Alex Puchulu",
       title: "Director of Sales & Marketing",
       company: "Enterprise Cleaning Corporation",
-      phone: "508-304-2369"
+      phone: "508-890-1000"
     }
   },
   {
@@ -271,7 +271,7 @@ export const successStories: SuccessStory[] = [
       name: "Alex Puchulu",
       title: "Director of Sales & Marketing",
       company: "Enterprise Cleaning Corporation",
-      phone: "508-304-2369"
+      phone: "508-890-1000"
     }
   },
   {
@@ -318,7 +318,7 @@ export const successStories: SuccessStory[] = [
       name: "Alex Puchulu",
       title: "Director of Sales & Marketing",
       company: "Enterprise Cleaning Corporation",
-      phone: "508-304-2369"
+      phone: "508-890-1000"
     }
   }
 ];

@@ -158,10 +158,13 @@ export function Footer() {
                   <Link href="/best-commercial-cleaning-company-hartford-ct" className="text-[#FFE800] font-bold hover:underline">Hartford, CT</Link>
                 </span>
               </li>
-              <li className="flex flex-col gap-2">
+              <li className="flex flex-col gap-1.5">
                 <div className="flex items-center gap-3">
                   <Phone className="size-5 shrink-0 text-white" />
-                  <span>Serving New England: <a href="tel:5083042369" className="text-[#FFE800] font-bold hover:underline">508-304-2369</a></span>
+                  <span>Serving New England: <a href="tel:5088901000" className="text-[#FFE800] font-bold hover:underline">508-890-1000</a></span>
+                </div>
+                <div className="pl-8 text-xs text-white/75">
+                  Sales Direct (Alex): <a href="tel:5083042369" className="text-white hover:text-[#FFE800] font-semibold hover:underline">508-304-2369</a>
                 </div>
               </li>
               <li className="flex items-center gap-3">

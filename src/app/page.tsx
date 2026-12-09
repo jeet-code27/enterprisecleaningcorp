@@ -134,7 +134,7 @@ const faqSchema = {
       "name": "How do I get a commercial cleaning quote?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Request a free on-site walkthrough or call (508) 304-2369. We review your building, schedule and needs, then send a custom plan."
+        "text": "Request a free on-site walkthrough or call (508) 890-1000. We review your building, schedule and needs, then send a custom plan."
       }
     },
     {

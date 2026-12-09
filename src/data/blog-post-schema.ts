@@ -39,7 +39,7 @@ export const BLOG_POST_SCHEMA: Record<string, Record<string, unknown>> = {
         "@type": "ImageObject",
         "url": "https://www.enterprisecleaningcorp.com/images/ecc-new-logo.png",
       },
-      "telephone": "+1-508-304-2369",
+      "telephone": "+1-508-890-1000",
       "email": "sales@enterprisecleaningcorp.com",
       "address": {
         "@type": "PostalAddress",

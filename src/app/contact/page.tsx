@@ -78,9 +78,15 @@ export default function ContactPage() {
                   </div>
                   <div className="min-w-0 flex-1">
                     <h3 className="text-base sm:text-lg font-bold text-slate-900 mb-1">Call Us 24/7</h3>
-                    <a href="tel:5083042369" className="text-base sm:text-lg text-slate-600 hover:text-[#00B8FF] font-medium transition-colors">
-                      (508) 304-2369
+                    <a href="tel:5088901000" className="text-base sm:text-lg text-slate-800 hover:text-[#00B8FF] font-bold transition-colors">
+                      (508) 890-1000
                     </a>
+                    <p className="text-xs sm:text-sm text-slate-500 font-medium mt-1">
+                      Sales Direct (Alex Puchulu):{" "}
+                      <a href="tel:5083042369" className="text-slate-700 hover:text-[#00B8FF] font-semibold transition-colors">
+                        (508) 304-2369
+                      </a>
+                    </p>
                   </div>
                 </div>
 
@@ -251,8 +257,8 @@ export default function ContactPage() {
         className="bg-white border-t border-slate-100"
         title="Need Immediate Assistance?"
         action={{
-          text: "Call (508) 304-2369",
-          href: "tel:5083042369",
+          text: "Call (508) 890-1000",
+          href: "tel:5088901000",
           variant: "destructive",
         }}
       >
