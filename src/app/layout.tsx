@@ -167,7 +167,6 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.enterprisecleaningcorp.com"),
   title: "Enterprise Cleaning Corp | Commercial Cleaning Services",
   description: "Enterprise Cleaning Corporation provides professional commercial cleaning, janitorial, and emergency cleanup services across Central MA, Rhode Island & Southern NH.",
-  keywords: "Commercial Cleaning, Janitorial Services, Office Cleaning Central MA, Facility Maintenance, Floor Care, Water Damage Cleanup, Enterprise Cleaning Corp",
   authors: [{ name: "Enterprise Cleaning Corporation" }],
   publisher: "Enterprise Cleaning Corporation",
   creator: "Enterprise Cleaning Corporation",

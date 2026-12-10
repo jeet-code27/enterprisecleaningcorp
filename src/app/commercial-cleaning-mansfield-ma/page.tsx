@@ -11,6 +11,7 @@ import {
 
 const PAGE_URL = "https://www.enterprisecleaningcorp.com/commercial-cleaning-mansfield-ma";
 const TITLE = "Commercial Cleaning Company in Mansfield, MA | Enterprise Cleaning";
+const OG_IMAGE = "https://www.enterprisecleaningcorp.com/images/office_cleaning_hero.png";
 const DESCRIPTION = "Commercial cleaning company in Mansfield, MA for offices, Cabot Business Park, warehouses, medical and retail sites. Same crew every visit. Free walkthrough.";
 
 export const metadata: Metadata = {
@@ -24,8 +25,9 @@ export const metadata: Metadata = {
     siteName: "Enterprise Cleaning Corporation",
     locale: "en_US",
     type: "website",
+    images: [{ url: OG_IMAGE, alt: "Commercial cleaning in Mansfield, MA" }],
   },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [OG_IMAGE] },
   robots: {
     index: true,
     follow: true,
@@ -55,6 +57,18 @@ const FAQS = [
   {
     q: "How much does commercial cleaning cost in Mansfield, MA?",
     a: "Pricing depends on square footage, building type, floor surfaces, restroom count and cleaning frequency. We provide a free on-site walkthrough and a written quote for every Mansfield property before any contract is signed.",
+  },
+  {
+    q: "Do you offer day porter services in Mansfield?",
+    a: "Yes. A day porter works on site during business hours to restock restrooms, handle spills, and keep lobbies and break rooms clean. Mansfield offices, medical buildings, and retail sites often pair a day porter with nightly cleaning.",
+  },
+  {
+    q: "Do you provide janitorial services for medical offices in Mansfield?",
+    a: "Yes. We clean medical and dental offices in Mansfield after patient hours, disinfecting exam rooms, waiting areas, and restrooms with hospital-grade products and following your practice's protocols.",
+  },
+  {
+    q: "How often should a Mansfield office be cleaned?",
+    a: "Most Mansfield offices are cleaned three to five nights a week. Busier buildings with heavy visitor traffic or shared common areas usually need five nights, often with a day porter. We set the schedule with you after a free walkthrough.",
   },
   {
     q: "How do I get a cleaning quote for my Mansfield property?",
@@ -114,7 +128,7 @@ export default function MansfieldCityPage() {
             <div className="py-12 lg:py-16 pr-0 lg:pr-8 space-y-7">
               <div className="inline-flex items-center gap-2 text-sm font-bold text-[#0090c8] bg-[#0090c8]/8 border border-[#0090c8]/20 px-4 py-1.5 rounded-full">
                 <MapPin className="w-3.5 h-3.5 text-[#E31837]" />
-                Mansfield, MA &bull; I-95 &amp; I-495 Corridor
+                Mansfield, Massachusetts &bull; I-95 &amp; I-495 Corridor
               </div>
 
               <div>
@@ -126,7 +140,7 @@ export default function MansfieldCityPage() {
               </div>
 
               <p className="text-lg text-slate-500 font-medium leading-relaxed max-w-xl">
-                Enterprise Cleaning Corporation is the commercial cleaning company Mansfield businesses call for nightly janitorial, floor care, warehouse cleaning and day porter service, from Cabot Business Park to the Route 140 and School Street corridors.
+                Enterprise Cleaning Corporation is the commercial cleaning company Mansfield, Massachusetts businesses call for nightly janitorial, floor care, warehouse cleaning and day porter service, from Cabot Business Park to the Route 140 and School Street corridors.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
@@ -275,8 +289,8 @@ export default function MansfieldCityPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {(([
               { icon: Clock, title: "Office & Janitorial Cleaning", desc: "Nightly or after-hours cleaning of offices, restrooms, break rooms and common areas, scheduled around your business hours.", href: "/office-cleaning" },
-              { icon: Users, title: "Day Porter Services", desc: "Daytime staff for restocking, restroom checks, spill response and lobby upkeep while your building is open.", href: "/office-cleaning" },
-              { icon: Sparkles, title: "Floor & Carpet Care", desc: "Stripping, waxing, burnishing, auto-scrubbing and carpet extraction to protect flooring and keep a professional appearance.", href: "/floor-care-services-central-ma" },
+              { icon: Users, title: "Day Porter Services", desc: "Daytime staff for restocking, restroom checks, spill response and lobby upkeep while your building is open.", href: "/janitorial-services" },
+              { icon: Sparkles, title: "Floor & Carpet Care", desc: "Stripping, waxing, burnishing, auto-scrubbing, carpet extraction, and tile and grout cleaning in Mansfield and Norton to protect flooring and keep a professional appearance.", href: "/floor-care-services-central-ma" },
               { icon: Truck, title: "Warehouse & Distribution Cleaning", desc: "Dock cleaning, aisle scrubbing and high-reach dust control for Cabot Business Park and I-495 logistics buildings.", href: "/warehouse-distribution-cleaning-central-ma" },
               { icon: CalendarCheck, title: "Post-Construction Cleaning", desc: "Rough, final and touch-up cleaning for contractors and owners bringing new or renovated space online.", href: "/post-construction-cleaning-massachusetts" },
               { icon: ShieldCheck, title: "24/7 Emergency Cleanup", desc: "Rapid response for water, flood and storm damage so your Mansfield facility can reopen quickly.", href: "/emergency-restoration-services-central-ma" },
@@ -292,6 +306,32 @@ export default function MansfieldCityPage() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── JANITORIAL + MEDICAL ─── */}
+      <section className="py-16 md:py-20 bg-white border-b border-slate-200">
+        <div className="container mx-auto px-4 md:px-6 max-w-4xl space-y-12">
+          <div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
+              Commercial Janitorial Services in Mansfield, MA
+            </h2>
+            <p className="text-slate-600 font-medium leading-relaxed">
+              Our{" "}
+                  <Link href="/janitorial-services" className={linkCls}>commercial janitorial services</Link>{" "}
+                  give Mansfield offices, medical suites and light-industrial buildings the daily cleaning that keeps them running. Our janitor services cover restrooms cleaned and restocked, trash and recycling removed, break rooms wiped down, and high-touch surfaces disinfected. For office cleaning, crews work nightly after your team leaves and follow a written checklist built for your building, from Cabot Business Park to the Route 140 corridor. Buildings that need attention during the day can add a day porter, and every account has one point of contact.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
+              Healthcare and Medical Office Cleaning in Mansfield
+            </h2>
+            <p className="text-slate-600 font-medium leading-relaxed">
+              Medical practices, dental offices and outpatient suites in Mansfield need more than a standard office checklist. Our{" "}
+                  <Link href="/medical-office-cleaning" className={linkCls}>medical office cleaning</Link>{" "}
+                  crews disinfect exam rooms, waiting areas and restrooms with hospital-grade products, use color-coded microfiber to prevent cross-contamination, and handle trash according to your practice&apos;s protocols. Cleaning is scheduled after patient hours so care is never interrupted. Crews are background-checked and trained in pathogen control, and the same team returns every visit so your staff knows who is in the building.
+            </p>
           </div>
         </div>
       </section>

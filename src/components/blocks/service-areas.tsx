@@ -48,6 +48,14 @@ const cityLinks: Record<string, string> = {
   "Norwood": "/best-commercial-cleaning-company-norwood-ma",
 };
 
+// Central MA city pages that also belong in a regional group.
+const EXTRA_REGION_CITIES: Record<string, { slug: string; city: string; state: string }[]> = {
+  "Greater Boston": [
+    { slug: "commercial-cleaning-framingham-ma", city: "Framingham", state: "MA" },
+    { slug: "commercial-cleaning-mansfield-ma", city: "Mansfield", state: "MA" },
+  ],
+};
+
 const locations = [
   "Worcester", "Shrewsbury", "Auburn", "Holden", "Westborough",
   "West Boylston", "Northborough", "Southborough", "Marlborough", "Millbury",
@@ -126,14 +134,17 @@ export function ServiceAreas() {
         {/* Greater Boston, Western MA & Connecticut */}
         <div className="mt-12">
           <h3 className="text-center text-xl md:text-2xl font-extrabold text-slate-900 mb-6">
-            Now Expanding across <span className="text-[#00B8FF]">Greater Boston, Western MA &amp; Connecticut</span>
+            Also Serving <span className="text-[#00B8FF]">Greater Boston, Western MA &amp; Connecticut</span>
           </h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
             {regionalCitiesByRegion().map(group => (
               <div key={group.region} className="rounded-2xl border border-slate-200 bg-slate-50/60 p-4">
                 <p className="text-xs font-extrabold uppercase tracking-widest text-[#E31837] mb-3">{group.region}</p>
                 <div className="grid grid-cols-2 sm:grid-cols-1 gap-2">
-                  {group.cities.map(c => (
+                  {[
+                    ...group.cities.map(c => ({ slug: c.slug, city: c.city, state: c.state })),
+                    ...(EXTRA_REGION_CITIES[group.region] || []),
+                  ].map(c => (
                     <Link
                       key={c.slug}
                       href={`/${c.slug}`}

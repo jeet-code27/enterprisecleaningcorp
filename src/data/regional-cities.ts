@@ -13,6 +13,13 @@ export interface RegionalFAQ {
   a: string;
 }
 
+export interface RegionalExtraSection {
+  heading: string;
+  /** Plain text; "[label](/path)" marks an explicit link. */
+  paragraphs: string[];
+  qa?: RegionalFAQ[];
+}
+
 export interface RegionalCityData {
   city: string;
   state: "MA" | "CT";
@@ -31,6 +38,7 @@ export interface RegionalCityData {
   business: { heading: string; paragraphs: string[] };
   approach: { heading: string; paragraphs: string[] };
   services: { heading: string; intro: string; items: RegionalNamedItem[] };
+  extraSections?: RegionalExtraSection[];
   industries: { heading: string; intro: string; items: RegionalNamedItem[] };
   areas: { heading: string; intro: string; items: RegionalNamedItem[]; nearby: string[] };
   why: { heading: string; items: string[] };

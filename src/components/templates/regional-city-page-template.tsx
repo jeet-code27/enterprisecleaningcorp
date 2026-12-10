@@ -91,26 +91,51 @@ const NATIVE_TOWN_LINKS: Record<string, string> = {
   "West Boylston": "/commercial-cleaning-west-boylston-ma",
 };
 
+// Non-regional city pages listed alongside a region in the "More service areas" hub.
+const EXTRA_REGION_LINKS: Record<string, { href: string; label: string }[]> = {
+  "Greater Boston": [
+    { href: "/commercial-cleaning-framingham-ma", label: "Commercial cleaning in Framingham, MA" },
+    { href: "/commercial-cleaning-mansfield-ma", label: "Commercial cleaning in Mansfield, MA" },
+  ],
+};
+
 const LINK_CLASS = "text-[#0090c8] font-semibold hover:underline";
 
+const EXPLICIT_LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+// "[label](/path)" in the copy is an explicit link; the rest gets COPY_LINKS phrases. One link per target per paragraph.
 function linkify(text: string, links: Record<string, string> = COPY_LINKS): React.ReactNode[] {
-  const phrases = Object.keys(links).sort((a, b) => b.length - a.length);
-  const lower = text.toLowerCase();
-  const matches: { start: number; end: number; href: string }[] = [];
-  for (const phrase of phrases) {
+  const matches: { start: number; end: number; href: string; label: string }[] = [];
+  let plain = "";
+  let last = 0;
+  for (const m of text.matchAll(EXPLICIT_LINK)) {
+    plain += text.slice(last, m.index);
+    matches.push({ start: plain.length, end: plain.length + m[1].length, href: m[2], label: m[1] });
+    plain += m[1];
+    last = m.index + m[0].length;
+  }
+  plain += text.slice(last);
+
+  const usedHrefs = new Set(matches.map(m => m.href));
+  const lower = plain.toLowerCase();
+  for (const phrase of Object.keys(links).sort((a, b) => b.length - a.length)) {
+    const href = links[phrase];
+    if (usedHrefs.has(href)) continue;
     const start = lower.indexOf(phrase.toLowerCase());
     if (start === -1) continue;
     const end = start + phrase.length;
     if (matches.some(m => start < m.end && end > m.start)) continue;
-    matches.push({ start, end, href: links[phrase] });
+    matches.push({ start, end, href, label: plain.slice(start, end) });
+    usedHrefs.add(href);
   }
   matches.sort((a, b) => a.start - b.start);
+  text = plain;
 
   const nodes: React.ReactNode[] = [];
   let cursor = 0;
   matches.forEach((m, i) => {
     if (m.start > cursor) nodes.push(text.slice(cursor, m.start));
-    const label = text.slice(m.start, m.end);
+    const label = m.label;
     nodes.push(
       m.href.startsWith("/") ? (
         <Link key={i} href={m.href} className={LINK_CLASS}>{label}</Link>
@@ -127,11 +152,9 @@ function linkify(text: string, links: Record<string, string> = COPY_LINKS): Reac
 export function regionalCityMetadata(city: RegionalCityData, heroImageIndex = 0): Metadata {
   const pageUrl = `${SITE_URL}/${city.slug}`;
   const heroImage = HERO_IMAGES[heroImageIndex % HERO_IMAGES.length];
-  const keywords = Array.from(new Set([city.primaryKeyword, ...city.keywords]));
   return {
     title: { absolute: city.metaTitle },
     description: city.metaDescription,
-    keywords: keywords.join(", "),
     alternates: { canonical: pageUrl },
     openGraph: {
       title: city.metaTitle,
@@ -439,6 +462,27 @@ export function RegionalCityPageTemplate({ city, heroImageIndex = 0 }: RegionalC
         </div>
       </section>
 
+      {city.extraSections && city.extraSections.length > 0 && (
+        <section className="py-14 md:py-20 bg-white">
+          <div className="container mx-auto px-4 md:px-6 max-w-4xl space-y-12 md:space-y-14">
+            {city.extraSections.map((sec) => (
+              <div key={sec.heading}>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-4">{sec.heading}</h2>
+                <div className="space-y-4 text-slate-600 font-medium leading-relaxed">
+                  {sec.paragraphs.map((p, i) => <p key={i}>{linkify(p)}</p>)}
+                </div>
+                {sec.qa?.map((item) => (
+                  <div key={item.q} className="mt-5 bg-slate-50 border border-slate-200 rounded-2xl p-5">
+                    <h3 className="font-extrabold text-slate-900 text-base mb-2">{item.q}</h3>
+                    <p className="text-slate-600 text-sm font-medium leading-relaxed">{linkify(item.a)}</p>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* ─── INDUSTRIES WE SERVE ─── */}
       <section className="py-14 md:py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-6xl">
@@ -494,7 +538,7 @@ export function RegionalCityPageTemplate({ city, heroImageIndex = 0 }: RegionalC
 
           <div className="border-t border-white/15 pt-8">
             <h3 className="text-sm font-extrabold uppercase tracking-widest text-slate-300 mb-4">
-              Nearby communities we plan to serve
+              Nearby communities we serve
             </h3>
             <ul className="flex flex-wrap gap-2">
               {city.areas.nearby.map(town => {
@@ -619,11 +663,14 @@ export function RegionalCityPageTemplate({ city, heroImageIndex = 0 }: RegionalC
                     {g.region}
                   </h3>
                   <ul className="space-y-2">
-                    {others.map(c => (
-                      <li key={c.slug}>
-                        <Link href={`/${c.slug}`} className="text-sm font-semibold text-slate-700 hover:text-[#0090c8] inline-flex items-center gap-1.5">
+                    {[
+                      ...others.map(c => ({ href: `/${c.slug}`, label: `Commercial cleaning in ${c.city}, ${c.state}` })),
+                      ...(EXTRA_REGION_LINKS[g.region] || []),
+                    ].map(l => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="text-sm font-semibold text-slate-700 hover:text-[#0090c8] inline-flex items-center gap-1.5">
                           <ChevronRight className="w-3.5 h-3.5 text-[#0090c8]" />
-                          Commercial cleaning in {c.city}, {c.state}
+                          {l.label}
                         </Link>
                       </li>
                     ))}

@@ -9,12 +9,26 @@ import {
   Stethoscope, GraduationCap, Truck, Award, ChevronDown
 } from "lucide-react";
 
+const PAGE_URL = "https://www.enterprisecleaningcorp.com/commercial-cleaning-framingham-ma";
+const TITLE = "Commercial Cleaning Services in Framingham, MA | Free Quote";
+const DESCRIPTION = "Commercial cleaning in Framingham, MA: office cleaning, floor care & day porter for Golden Triangle, Route 9 & downtown. Free walkthrough & written quote.";
+const OG_IMAGE = "https://www.enterprisecleaningcorp.com/images/framingham_cleaning_hero.png";
+
 export const metadata: Metadata = {
-  title: { absolute: "Commercial Cleaning Framingham, MA | Free Quote" },
-  description: "Commercial cleaning for Framingham offices and local businesses. Enterprise Cleaning: Owner-led since 2003 with 97% client retention. Get a free quote.",
-  keywords: "commercial cleaning services, commercial cleaning company, office cleaning services, commercial cleaning services massachusetts, commercial cleaning ma, corporate office cleaning in framingham, ma, commercial cleaning projects in framingham, ma, commercial floor care in framingham, ma, office cleaning services in framingham, ma, commercial cleaning services in framingham, ma, commercial cleaning services framingham ma",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: PAGE_URL,
+    siteName: "Enterprise Cleaning Corporation",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: OG_IMAGE, alt: "Commercial cleaning in Framingham, MA" }],
+  },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [OG_IMAGE] },
   alternates: {
-    canonical: "https://www.enterprisecleaningcorp.com/commercial-cleaning-framingham-ma"
+    canonical: PAGE_URL
   },
   robots: {
     index: true,
@@ -148,7 +162,7 @@ export default function FraminghamCityPage() {
               </div>
 
               <p className="text-lg text-slate-500 font-medium leading-relaxed max-w-xl">
-                Framingham anchors the MetroWest commercial region. Enterprise Cleaning Corporation provides premier commercial cleaning services in Framingham, MA, offering tailored corporate office cleaning in Framingham, MA, commercial floor care in Framingham, MA, and dedicated day porter support for Golden Triangle retail, Route 9 office parks, and diverse commercial cleaning projects in Framingham, MA.
+                Enterprise Cleaning Corporation provides commercial cleaning services in Framingham, MA for corporate offices, Golden Triangle retail, Route 9 office parks, and downtown businesses. Owner-led since 2003, we offer nightly office cleaning, day porters, and floor care under one agreement. Request a free walkthrough and get a written quote.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
@@ -303,7 +317,7 @@ export default function FraminghamCityPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
               { icon: Clock, title: "23+ Years Regional Experience", text: "More than two decades serving Central Massachusetts, Rhode Island, and Southern New Hampshire." },
-              { icon: Users, title: "97% Client Retention Rate", text: "Reflecting unmatched consistency and long-term client trust — the highest in our market." },
+              { icon: Users, title: "97% Client Retention Rate", text: "Reflecting consistent crews and long-term client trust." },
               { icon: Trophy, title: "4× WBJ Award Winner", text: "Four-time Worcester Business Journal 'Best of Business' award winner, voted by the local community." },
               { icon: Award, title: "BBB Accredited Since 2007", text: "A track record of ethical business practices and responsive customer service spanning nearly two decades." },
               { icon: ShieldCheck, title: "Owner-Accessible Service", text: "You get direct access to leadership. No franchise ticket numbers. No call center runaround." },
@@ -330,7 +344,7 @@ export default function FraminghamCityPage() {
               Core Cleaning Services in Framingham, MA
             </h2>
             <p className="text-slate-500 font-medium leading-relaxed">
-              Enterprise Cleaning Corporation provides a full range of commercial cleaning services framingham ma organizations count on daily. From recurring office cleaning services in framingham, ma to specialized floor maintenance, our programs are scaled to fit single suites or multi-building campuses:
+              Enterprise Cleaning Corporation provides a full range of commercial cleaning services for Framingham organizations, from recurring office cleaning to specialized floor maintenance. Programs are scaled to fit single suites or multi-building campuses:
             </p>
           </div>
 
@@ -346,7 +360,7 @@ export default function FraminghamCityPage() {
                 icon: Users,
                 title: "Day Porter Services",
                 desc: "On-site daytime staff who handle restocking, spot-cleaning, restroom checks, and light maintenance while your facility is open and in use.",
-                href: "/office-cleaning"
+                href: "/janitorial-services"
               },
               {
                 icon: Sparkles,
@@ -364,7 +378,7 @@ export default function FraminghamCityPage() {
                 icon: CalendarCheck,
                 title: "Post Construction",
                 desc: "Rough, final, and touch-up cleaning phases for contractors, developers, and property owners bringing a newly built or renovated space online.",
-                href: "/post-construction-cleaning-central-ma"
+                href: "/post-construction-cleaning-massachusetts"
               },
               {
                 icon: Truck,
@@ -384,6 +398,32 @@ export default function FraminghamCityPage() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── OFFICE + FLOOR CARE ─── */}
+      <section className="py-16 md:py-20 bg-white border-b border-slate-200">
+        <div className="container mx-auto px-4 md:px-6 max-w-4xl space-y-12">
+          <div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
+              Corporate Office Cleaning in Framingham, MA
+            </h2>
+            <p className="text-slate-600 font-medium leading-relaxed">
+              Framingham is home to corporate headquarters, regional offices and professional firms along Route 9 and in the Golden Triangle, and those offices are judged by how they look at 8 a.m. Our{" "}
+                <Link href="/office-cleaning" className="text-[#0090c8] font-semibold hover:underline">office cleaning</Link>{" "}
+                crews handle workstations, conference rooms, break rooms, restrooms and lobbies after hours, following a written checklist for your floor plan. Multi-floor offices can add a day porter to restock restrooms and reset meeting rooms during the day. You get the same crew every visit, a written scope before you sign, and a direct line to the owner when something needs attention.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
+              Commercial Floor Care and Floor Maintenance in Framingham, MA
+            </h2>
+            <p className="text-slate-600 font-medium leading-relaxed">
+              Framingham&apos;s office parks, retail centers and medical buildings see heavy foot traffic, and floors show it first. Our{" "}
+                <Link href="/floor-care-services-central-ma" className="text-[#0090c8] font-semibold hover:underline">commercial floor care</Link>{" "}
+                team strips and refinishes VCT, burnishes and maintains finished floors, scrubs tile and grout, and cleans carpet with hot water extraction on a planned cycle. Regular maintenance between deep cleans keeps the finish from wearing through, so floors last longer and look better for tenants and customers. Work is scheduled after hours or on weekends, and each building&apos;s floor maintenance plan is written into your scope.
+            </p>
           </div>
         </div>
       </section>
@@ -526,10 +566,20 @@ export default function FraminghamCityPage() {
               </h2>
               <div className="space-y-4 text-slate-200 font-medium leading-relaxed text-[0.97rem]">
                 <p>
-                  In addition to Framingham, Enterprise Cleaning Corporation regularly services commercial properties in the surrounding communities of Natick, Ashland, Southborough, Marlborough, and throughout the broader Central Massachusetts, Rhode Island, and Southern New Hampshire region.
+                  In addition to Framingham, Enterprise Cleaning Corporation regularly services commercial properties in the surrounding communities of{" "}
+                  <Link href="/commercial-cleaning-natick-ma" className="text-[#FFE800] font-bold hover:underline">Natick</Link>, Ashland,{" "}
+                  <Link href="/commercial-cleaning-southborough-ma" className="text-[#FFE800] font-bold hover:underline">Southborough</Link>,{" "}
+                  <Link href="/commercial-cleaning-marlborough-ma" className="text-[#FFE800] font-bold hover:underline">Marlborough</Link>, and throughout the broader Central Massachusetts, Rhode Island, and Southern New Hampshire region.
                 </p>
                 <p>
                   For a Framingham property or facility manager, that means a cleaning plan that&apos;s actually built around which of the city&apos;s three commercial districts your building sits in, rather than a generic contract that treats a Golden Triangle retail center the same as a Route 9 corporate office.
+                </p>
+                <p>
+                  Nearby service areas:{" "}
+                  <Link href="/best-commercial-cleaning-company-newton-ma" className="text-[#FFE800] font-bold hover:underline">Newton</Link>,{" "}
+                  <Link href="/best-commercial-cleaning-company-needham-ma" className="text-[#FFE800] font-bold hover:underline">Needham</Link>,{" "}
+                  <Link href="/best-commercial-cleaning-company-norwood-ma" className="text-[#FFE800] font-bold hover:underline">Norwood</Link> and{" "}
+                  <Link href="/best-commercial-cleaning-company-burlington-ma" className="text-[#FFE800] font-bold hover:underline">Burlington</Link>.
                 </p>
               </div>
               <div className="flex gap-4 pt-2">

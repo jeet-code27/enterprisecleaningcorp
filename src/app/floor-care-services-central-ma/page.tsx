@@ -447,6 +447,9 @@ export default function FloorCarePage() {
             <p className="text-lg text-white/80 font-medium leading-relaxed max-w-4xl mx-auto text-left">
               We bring 97% client retention, four Worcester Business Journal “Best of Business” awards, and BBB accreditation since 2007 to every floor care contract, and we serve Massachusetts, Rhode Island, and New Hampshire. Our crews work throughout Shrewsbury, Auburn, Holden, Westborough, and the wider Central MA region — extending across Eastern MA to handle specialized floor cleaning wilmington ma business parks require — restoring and maintaining commercial floors for offices, healthcare facilities, schools, municipal buildings, and industrial sites.
             </p>
+            <p className="text-lg text-white/80 font-medium leading-relaxed max-w-4xl mx-auto text-left mt-4">
+              Outside Central MA, floor care is part of our programs for <Link href="/commercial-cleaning-framingham-ma" className="text-[#FFE800] font-bold hover:underline">commercial cleaning in Framingham, MA</Link>, <Link href="/best-commercial-cleaning-company-burlington-ma" className="text-[#FFE800] font-bold hover:underline">commercial cleaning in Burlington, MA</Link>, <Link href="/commercial-cleaning-mansfield-ma" className="text-[#FFE800] font-bold hover:underline">commercial cleaning in Mansfield, MA</Link> and <Link href="/best-commercial-cleaning-company-west-springfield-ma" className="text-[#FFE800] font-bold hover:underline">commercial cleaning in West Springfield, MA</Link>.
+            </p>
           </div>
 
           {/* Stats Grid */}
