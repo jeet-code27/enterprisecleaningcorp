@@ -198,7 +198,7 @@ export const metadata: Metadata = {
     description: "Enterprise Cleaning Corporation provides professional commercial cleaning, janitorial, and emergency cleanup services across Central MA, Rhode Island & Southern NH.",
   },
   other: {
-    "business-profile-verification": "eM7mYVGMQbQcOudTbVZkwtoiqxYRN6CIh_kWKDWp-Vo",
+    "business-profile-verification": "9BgjktATTLyLio79rU6EaVUP3jyVjiF6VudsTgmvLyo",
   },
 };
 
