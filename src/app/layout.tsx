@@ -85,6 +85,7 @@ const localBusinessSchema = {
     "https://www.facebook.com/people/Enterprise-Cleaning/61591593631296/",
     "https://www.instagram.com/enterprisecleaningcorporation",
     "https://www.linkedin.com/company/enterprise-cleaning-corporation/",
+    "https://www.youtube.com/channel/UCWbhRG65QaYXVddmHUU0d3w",
     "https://www.bbb.org/us/ma/west-boylston/profile/cleaning-services/enterprise-cleaning-corporation-0101-92576"
   ],
   "areaServed": [

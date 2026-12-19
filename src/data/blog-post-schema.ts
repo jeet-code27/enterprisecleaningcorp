@@ -53,6 +53,7 @@ export const BLOG_POST_SCHEMA: Record<string, Record<string, unknown>> = {
         "https://www.facebook.com/people/Enterprise-Cleaning/61591593631296/",
         "https://www.instagram.com/enterprisecleaningcorporation",
         "https://www.linkedin.com/company/enterprise-cleaning-corporation/",
+        "https://www.youtube.com/channel/UCWbhRG65QaYXVddmHUU0d3w",
       ],
     },
     "isPartOf": {

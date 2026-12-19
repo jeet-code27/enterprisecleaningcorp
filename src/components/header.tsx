@@ -31,6 +31,12 @@ const LinkedinIcon = ({ className = "size-3.5" }: { className?: string }) => (
   </svg>
 )
 
+const YoutubeIcon = ({ className = "size-3.5" }: { className?: string }) => (
+  <svg className={className} fill="currentColor" viewBox="0 0 24 24">
+    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+  </svg>
+)
+
 const coreServices = [
   {
     title: "Janitorial Services",
@@ -146,7 +152,7 @@ export function Header() {
           </div>
           {/* Desktop Static Bar */}
           <div className="hidden sm:flex items-center w-full justify-between gap-4 flex-wrap">
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-3">
               <span className="flex items-center gap-1.5"><MapPin className="size-3.5 text-white" />99 Hartwell Street, Suite B, West Boylston, MA 01583</span>
               <span className="text-white/50">|</span>
               <Link
@@ -164,10 +170,10 @@ export function Header() {
               <span className="text-white/50">|</span>
               <a href="mailto:sales@enterprisecleaningcorp.com" className="flex items-center gap-1.5 hover:underline"><Mail className="size-3.5 text-white" />sales@enterprisecleaningcorp.com</a>
             </div>
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-3">
               <a href="tel:5088901000" className="flex items-center gap-1.5 font-bold hover:underline"><Phone className="size-3.5 text-[#FFE800]" />Serving New England: 508-890-1000</a>
               <span className="text-white/50">|</span>
-              <div className="flex items-center gap-2.5">
+              <div className="flex items-center gap-2">
                 <a
                   href="https://www.facebook.com/people/Enterprise-Cleaning/61591593631296/"
                   target="_blank"
@@ -194,6 +200,15 @@ export function Header() {
                   aria-label="LinkedIn"
                 >
                   <LinkedinIcon className="size-4" />
+                </a>
+                <a
+                  href="https://www.youtube.com/channel/UCWbhRG65QaYXVddmHUU0d3w"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#FFE800] transition-colors p-0.5"
+                  aria-label="YouTube"
+                >
+                  <YoutubeIcon className="size-4" />
                 </a>
               </div>
             </div>
@@ -485,6 +500,15 @@ function MobileNav({ isPostConstruction }: { isPostConstruction?: boolean }) {
                 aria-label="LinkedIn"
               >
                 <LinkedinIcon className="size-5" />
+              </a>
+              <a
+                href="https://www.youtube.com/channel/UCWbhRG65QaYXVddmHUU0d3w"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-700 hover:bg-[#0090c8] hover:text-white transition-colors"
+                aria-label="YouTube"
+              >
+                <YoutubeIcon className="size-5" />
               </a>
             </div>
           </div>
