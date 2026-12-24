@@ -344,6 +344,43 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* ─── EMPLOYEE OF THE YEAR ─── */}
+      <section className="py-20 md:py-24 bg-white">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFE800]/30 border border-[#FFE800] mb-4">
+              <Trophy className="w-4 h-4 text-[#E31837]" />
+              <span className="text-xs font-extrabold text-slate-800 tracking-[0.15em] uppercase">Team Recognition</span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Employee of the Year <span className="text-[#0090c8]">2026</span>
+            </h2>
+            <p className="text-base sm:text-lg text-slate-600 font-medium leading-relaxed">
+              Every year we recognize team members whose care, consistency and reliability set the standard for our crews. Congratulations to our 2026 Employees of the Year.
+            </p>
+          </div>
+
+          <div className="grid sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
+            {["/images/employee-of-the-year-2026-1.jpg", "/images/employee-of-the-year-2026-2.jpg"].map((src) => (
+              <figure key={src} className="bg-slate-50 rounded-3xl border border-slate-200 p-3 sm:p-4 shadow-sm">
+                <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-slate-200">
+                  <img
+                    src={src}
+                    alt="Enterprise Cleaning Corporation Employee of the Year 2026"
+                    loading="lazy"
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <figcaption className="flex items-center justify-center gap-2 pt-4 pb-1 text-sm sm:text-base font-extrabold text-slate-900">
+                  <Award className="w-5 h-5 text-[#E31837]" />
+                  Employee of the Year 2026
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ─── SAFETY CERTIFICATIONS & PROPRIETARY TECHNOLOGY SECTION ─── */}
       <section className="py-20 md:py-24 bg-slate-50 border-t border-slate-200">
         <div className="container mx-auto px-4 md:px-6 max-w-7xl">
