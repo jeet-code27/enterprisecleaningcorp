@@ -17,6 +17,8 @@ import {
   Filter,
   Target
 } from "lucide-react";
+import type { LeadSource } from "@/lib/lead-source";
+import { LeadSourceBadge, LeadSourceDetails } from "@/components/admin/lead-source";
 
 export interface AdLeadItem {
   _id: string;
@@ -28,6 +30,7 @@ export interface AdLeadItem {
   facilitySize?: string;
   message?: string;
   source: string;
+  leadSource?: Partial<LeadSource> | null;
   status: "New" | "Contacted" | "In Progress" | "Closed";
   createdAt: string;
 }
@@ -241,6 +244,7 @@ export function AdLeadsClient({ initialLeads }: { initialLeads: AdLeadItem[] }) 
                       <span className="inline-block px-2.5 py-1 rounded-lg bg-sky-50 text-[#003057] text-xs font-bold border border-sky-100">
                         {lead.serviceType}
                       </span>
+                      <LeadSourceBadge source={lead.leadSource} />
                     </td>
 
                     <td className="p-4 whitespace-nowrap text-xs text-slate-500">
@@ -353,6 +357,10 @@ export function AdLeadsClient({ initialLeads }: { initialLeads: AdLeadItem[] }) 
               <span className="inline-block px-3 py-1 rounded-xl bg-sky-100 text-[#003057] font-bold text-sm">
                 {selectedLead.serviceType}
               </span>
+            </div>
+
+            <div className="mb-6">
+              <LeadSourceDetails source={selectedLead.leadSource} />
             </div>
 
             {selectedLead.message && (

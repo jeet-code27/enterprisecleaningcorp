@@ -25,6 +25,7 @@ import {
   ExternalLink,
   Image as ImageIcon,
 } from "lucide-react";
+import type { LeadSource } from "@/lib/lead-source";
 
 export interface ConstructionBidItem {
   _id: string;
@@ -54,6 +55,7 @@ export interface ConstructionBidItem {
     [key: string]: { name: string; size: number; url?: string; type?: string } | null;
   };
   createdAt: string;
+  leadSource?: Partial<LeadSource> | null;
 }
 
 export function ConstructionBidsClient({

@@ -50,6 +50,7 @@ export default async function EmergencyDetailPage({
     paymentStatus: (raw as any).paymentStatus || "",
     stripePaymentIntentId: (raw as any).stripePaymentIntentId || "",
     stripeReceiptUrl: (raw as any).stripeReceiptUrl || "",
+    leadSource: (raw as any).leadSource || null,
     createdAt: (raw as any).createdAt
       ? new Date((raw as any).createdAt).toISOString()
       : new Date().toISOString(),

@@ -1,4 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
+import type { LeadSource } from '@/lib/lead-source';
 
 export interface IContactSubmission extends Document {
   firstName: string;
@@ -11,6 +12,7 @@ export interface IContactSubmission extends Document {
   message: string;
   status: string;
   createdAt: Date;
+  leadSource?: LeadSource;
 }
 
 const ContactSubmissionSchema = new Schema<IContactSubmission>({
@@ -23,6 +25,7 @@ const ContactSubmissionSchema = new Schema<IContactSubmission>({
   department: { type: String },
   message: { type: String, required: true },
   status: { type: String, default: "New" },
+  leadSource: { type: Schema.Types.Mixed },
   createdAt: { type: Date, default: Date.now },
 }, { strict: false });
 

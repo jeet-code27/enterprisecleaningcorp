@@ -3,6 +3,7 @@ import dbConnect from '@/lib/mongoose';
 import AdLead from '@/models/AdLead';
 import ContactSubmission from '@/models/ContactSubmission';
 import { sendEmail } from '@/lib/nodemailer';
+import { cleanLeadSource } from '@/lib/lead-source';
 
 const ALEX_EMAIL = process.env.ADMIN_EMAIL || "alex@enterprisecleaningcorp.com";
 const JULIO_EMAIL = "jbiage@enterprisecleaningcorp.com";
@@ -21,6 +22,7 @@ export async function POST(req: Request) {
       message,
       source = "Commercial Cleaning Ad LP"
     } = data;
+    const leadSource = cleanLeadSource(data.leadSource, req.headers.get("referer"), source);
 
     if (!fullName || !email || !phone || !serviceType) {
       return NextResponse.json(
@@ -43,6 +45,7 @@ export async function POST(req: Request) {
         facilitySize: facilitySize || "Not Specified",
         message: message || "Requested a commercial cleaning quote via ad landing page.",
         source,
+        leadSource,
         status: "New",
         createdAt: new Date(),
       });
@@ -64,6 +67,7 @@ export async function POST(req: Request) {
           company: companyName || "N/A",
           service: `[Ad Campaign Lead] ${serviceType}`,
           department: "Sales / Ad Leads",
+          leadSource,
           message: `[AD LEAD - ${facilitySize || 'Standard'}] ${message || 'Quote requested from ad landing page.'}`,
           status: "New",
           createdAt: new Date(),

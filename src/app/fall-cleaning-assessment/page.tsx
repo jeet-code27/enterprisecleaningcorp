@@ -25,6 +25,7 @@ import {
   ChevronDown,
   Wind
 } from "lucide-react";
+import { getLeadSource } from "@/lib/lead-source";
 
 export default function FallCleaningAssessmentPage() {
   const formRef = useRef<HTMLDivElement>(null);
@@ -68,6 +69,7 @@ export default function FallCleaningAssessmentPage() {
         facilitySize: formData.facilitySize,
         message: formData.message || "Requested Fall Facility Cleaning Assessment via Google My Business special offer.",
         source: "Google Business Profile - Fall Cleaning Assessment Offer",
+        leadSource: getLeadSource("Fall Cleaning Assessment Form"),
       };
 
       const res = await fetch("/api/ad-leads", {

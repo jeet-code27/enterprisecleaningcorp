@@ -3,6 +3,7 @@ import dbConnect from '@/lib/mongoose';
 import ContactSubmission from '@/models/ContactSubmission';
 import { sendEmail } from '@/lib/nodemailer';
 import { getContactAdminEmailHtml, getContactUserAutoReplyHtml } from '@/lib/emailTemplates';
+import { cleanLeadSource } from '@/lib/lead-source';
 
 const DEFAULT_ADMIN = process.env.ADMIN_EMAIL || "alex@enterprisecleaningcorp.com";
 const JULIO_EMAIL = "jbiage@enterprisecleaningcorp.com";
@@ -41,6 +42,8 @@ export async function POST(req: Request) {
     if (!data.service) {
       data.service = data.department ? `Quick Support - ${data.department}` : "General Commercial Cleaning";
     }
+
+    data.leadSource = cleanLeadSource(data.leadSource, req.headers.get('referer'), 'Website form');
 
     // 1. Save to MongoDB (Admin Panel)
     const newSubmission = new ContactSubmission(data);

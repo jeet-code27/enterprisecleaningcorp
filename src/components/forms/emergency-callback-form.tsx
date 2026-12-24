@@ -16,6 +16,7 @@ import {
   Droplets,
   Loader2,
 } from "lucide-react";
+import { getLeadSource } from "@/lib/lead-source";
 
 const EMERGENCY_TYPES = [
   "Water extraction and drying",
@@ -117,6 +118,7 @@ export function EmergencyCallbackForm() {
         body: JSON.stringify({
           ...formData,
           photos,
+          leadSource: getLeadSource("Emergency Callback Form"),
         }),
       });
 

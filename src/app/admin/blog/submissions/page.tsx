@@ -38,6 +38,7 @@ export default async function SubmissionsPage() {
     department: sub.department || "",
     message: sub.message || "",
     status: sub.status || "New",
+    leadSource: sub.leadSource || null,
     createdAt: sub.createdAt ? new Date(sub.createdAt).toISOString() : new Date().toISOString(),
   }));
 

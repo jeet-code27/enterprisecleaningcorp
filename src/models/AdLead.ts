@@ -1,4 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
+import type { LeadSource } from '@/lib/lead-source';
 
 export interface IAdLead extends Document {
   fullName: string;
@@ -9,6 +10,7 @@ export interface IAdLead extends Document {
   facilitySize?: string;
   message?: string;
   source: string;
+  leadSource?: LeadSource;
   status: "New" | "Contacted" | "In Progress" | "Closed";
   createdAt: Date;
 }
@@ -22,6 +24,7 @@ const AdLeadSchema = new Schema<IAdLead>({
   facilitySize: { type: String },
   message: { type: String },
   source: { type: String, default: "Commercial Cleaning Ad LP" },
+  leadSource: { type: Schema.Types.Mixed },
   status: { type: String, default: "New", enum: ["New", "Contacted", "In Progress", "Closed"] },
   createdAt: { type: Date, default: Date.now },
 }, { strict: false });

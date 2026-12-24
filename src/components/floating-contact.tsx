@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone, X, Send, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
+import { getLeadSource } from "@/lib/lead-source";
 
 export function FloatingContact() {
   const [isOpen, setIsOpen] = useState(false);
@@ -44,6 +45,7 @@ export function FloatingContact() {
           department: formData.department,
           service: `Quick Support (${formData.department})`,
           message: formData.message,
+          leadSource: getLeadSource("Floating Contact Widget"),
         }),
       });
 

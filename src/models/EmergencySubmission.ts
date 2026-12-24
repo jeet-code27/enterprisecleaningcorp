@@ -1,4 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
+import type { LeadSource } from '@/lib/lead-source';
 
 export interface IEmergencySubmission extends Document {
   name: string;
@@ -12,6 +13,7 @@ export interface IEmergencySubmission extends Document {
   photos?: string[];
   status: 'New' | 'Acknowledged' | 'Dispatched' | 'In Progress' | 'Completed';
   priority: 'URGENT' | 'HIGH' | 'NORMAL';
+  leadSource?: LeadSource;
   notes?: string;
 
   // Emergency Contract & Dispatch Authorization Fields
@@ -70,6 +72,7 @@ export interface EmergencyRequestItem {
   stripeReceiptUrl?: string;
 
   createdAt: string;
+  leadSource?: Partial<LeadSource> | null;
 }
 
 const EmergencySubmissionSchema = new Schema<IEmergencySubmission>(
@@ -83,6 +86,7 @@ const EmergencySubmissionSchema = new Schema<IEmergencySubmission>(
     email: { type: String, trim: true },
     companyName: { type: String, trim: true },
     photos: { type: [String], default: [] },
+    leadSource: { type: Schema.Types.Mixed },
     status: {
       type: String,
       enum: ['New', 'Acknowledged', 'Dispatched', 'In Progress', 'Completed'],

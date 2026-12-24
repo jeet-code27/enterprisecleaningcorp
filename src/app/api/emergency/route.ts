@@ -3,6 +3,7 @@ import dbConnect from '@/lib/mongoose';
 import EmergencySubmission from '@/models/EmergencySubmission';
 import { sendEmail } from '@/lib/nodemailer';
 import { getEmergencyAdminEmailHtml, getEmergencyUserAutoReplyHtml } from '@/lib/emailTemplates';
+import { cleanLeadSource } from '@/lib/lead-source';
 
 const ALEX_EMAIL = process.env.ADMIN_EMAIL || "alex@enterprisecleaningcorp.com";
 const JULIO_EMAIL = "jbiage@enterprisecleaningcorp.com";
@@ -39,6 +40,7 @@ export async function POST(req: Request) {
       email: data.email ? data.email.trim() : undefined,
       companyName: data.companyName ? data.companyName.trim() : undefined,
       photos: Array.isArray(data.photos) ? data.photos : [],
+      leadSource: cleanLeadSource(data.leadSource, req.headers.get('referer'), 'Emergency Callback Form'),
       status: 'New',
       priority: 'URGENT',
     });

@@ -18,6 +18,7 @@ import {
   FileCheck,
   ExternalLink
 } from "lucide-react";
+import { getLeadSource } from "@/lib/lead-source";
 
 export function GcBidCenter() {
   const [activeTab, setActiveTab] = useState<"projectBid" | "bidList">("projectBid");
@@ -244,6 +245,7 @@ ${formData.projectNotes || "No additional notes provided"}
         unionRequirement: formData.unionRequirement,
         nightWeekendWork: formData.nightWeekendWork,
         uploadedDocuments: uploadedFiles,
+        leadSource: getLeadSource("GC Bid Center – Project Bid Request"),
       };
 
       const response = await fetch("/api/contact", {
@@ -291,6 +293,7 @@ Notes / Trade Scope: ${bidListData.notes || "Add Enterprise Cleaning Corporation
         department: "Sales & Estimating",
         service: "Subcontractor Bid List Registration",
         message: structuredMessage,
+        leadSource: getLeadSource("GC Bid Center – Bid List Registration"),
       };
 
       const response = await fetch("/api/contact", {

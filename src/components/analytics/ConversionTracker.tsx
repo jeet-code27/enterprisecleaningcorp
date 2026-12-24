@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { trackPhoneCallClick, trackCTAButtonClick } from "./MetaPixel";
+import { rememberFirstTouch } from "@/lib/lead-source";
 
 declare global {
   interface Window {
@@ -17,6 +18,7 @@ declare global {
  */
 export function ConversionTracker() {
   useEffect(() => {
+    rememberFirstTouch();
     function handleClick(e: MouseEvent) {
       const target = (e.target as HTMLElement).closest("a");
       if (!target) return;

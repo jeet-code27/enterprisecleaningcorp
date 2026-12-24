@@ -18,6 +18,7 @@ export default async function AdLeadsPage() {
     facilitySize: lead.facilitySize || "Not Specified",
     message: lead.message || "",
     source: lead.source || "Ad Landing Page",
+    leadSource: lead.leadSource || null,
     status: lead.status || "New",
     createdAt: lead.createdAt ? new Date(lead.createdAt).toISOString() : new Date().toISOString(),
   }));

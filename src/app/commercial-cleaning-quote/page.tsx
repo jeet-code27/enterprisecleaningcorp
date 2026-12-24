@@ -33,6 +33,7 @@ import {
   trackPhoneCallClick, 
   trackCTAButtonClick 
 } from "@/components/analytics/MetaPixel";
+import { getLeadSource } from "@/lib/lead-source";
 
 // Core Services Data directly matching website
 const CORE_SERVICES = [
@@ -261,7 +262,7 @@ export default function CommercialCleaningLandingPage() {
       const res = await fetch("/api/ad-leads", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, source: "Meta/Google Commercial Cleaning Ad" }),
+        body: JSON.stringify({ ...formData, source: "Meta/Google Commercial Cleaning Ad", leadSource: getLeadSource("Commercial Cleaning Quote Form") }),
       });
 
       const result = await res.json();

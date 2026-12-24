@@ -28,6 +28,7 @@ import {
   ZoomIn
 } from "lucide-react";
 import { ConstructionBidItem } from "../ConstructionBidsClient";
+import { LeadSourceDetails } from "@/components/admin/lead-source";
 
 interface BidDetailClientProps {
   bid: ConstructionBidItem;
@@ -583,6 +584,8 @@ export function BidDetailClient({ bid: initialBid }: BidDetailClientProps) {
               )}
             </div>
           </div>
+
+          <LeadSourceDetails source={bid.leadSource} />
 
           {/* Submission Metadata */}
           <div className="bg-card rounded-2xl border border-border p-6 shadow-sm space-y-3 text-xs text-muted-foreground">

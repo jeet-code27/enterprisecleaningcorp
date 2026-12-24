@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import { ArrowRight, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
 import { fireLeadConversion } from "@/components/analytics/ConversionTracker";
 import { trackLeadSubmission } from "@/components/analytics/MetaPixel";
+import { getLeadSource } from "@/lib/lead-source";
 
 export function ContactForm() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -52,7 +53,7 @@ export function ContactForm() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, leadSource: getLeadSource("Contact Page Form") }),
       });
 
       const result = await response.json();

@@ -33,6 +33,8 @@ import {
   ExternalLink,
   CheckCircle2
 } from "lucide-react";
+import type { LeadSource } from "@/lib/lead-source";
+import { LeadSourceBadge, LeadSourceDetails, leadSourceText } from "@/components/admin/lead-source";
 
 export interface ContactSubmissionItem {
   _id: string;
@@ -46,6 +48,7 @@ export interface ContactSubmissionItem {
   message: string;
   status?: string;
   createdAt: string;
+  leadSource?: Partial<LeadSource> | null;
 }
 
 export function ContactSubmissionsClient({ 
@@ -230,6 +233,7 @@ export function ContactSubmissionsClient({
         const service = (sub.service || "").toLowerCase();
         const department = (sub.department || "").toLowerCase();
         const message = (sub.message || "").toLowerCase();
+        const source = leadSourceText(sub.leadSource).toLowerCase();
 
         return (
           fullName.includes(query) ||
@@ -238,7 +242,8 @@ export function ContactSubmissionsClient({
           company.includes(query) ||
           service.includes(query) ||
           department.includes(query) ||
-          message.includes(query)
+          message.includes(query) ||
+          source.includes(query)
         );
       }
 
@@ -306,6 +311,7 @@ export function ContactSubmissionsClient({
       "Requested Service",
       "Department",
       "Status",
+      "Lead Source",
       "Message Content"
     ];
 
@@ -319,6 +325,7 @@ export function ContactSubmissionsClient({
       `"${(sub.service || "").replace(/"/g, '""')}"`,
       `"${(sub.department || "").replace(/"/g, '""')}"`,
       `"${(sub.status || "New").replace(/"/g, '""')}"`,
+      `"${leadSourceText(sub.leadSource).replace(/"/g, '""')}"`,
       `"${(sub.message || "").replace(/"/g, '""')}"`
     ]);
 
@@ -814,6 +821,7 @@ export function ContactSubmissionsClient({
                               Dept: {sub.department}
                             </div>
                           )}
+                          <LeadSourceBadge source={sub.leadSource} />
                         </td>
 
                         {/* Message Preview */}
@@ -946,6 +954,7 @@ export function ContactSubmissionsClient({
                         {formattedDate}
                       </span>
                     </div>
+                    <LeadSourceBadge source={sub.leadSource} />
 
                     {/* Contact Quick Buttons */}
                     <div className="grid grid-cols-2 gap-2 text-xs font-semibold bg-slate-50 p-2.5 rounded-xl border border-slate-100" onClick={(e) => e.stopPropagation()}>
@@ -1162,6 +1171,8 @@ export function ContactSubmissionsClient({
                   </div>
                 )}
               </div>
+
+              <LeadSourceDetails source={selectedSub.leadSource} />
 
               {/* Full Message Content */}
               <div>

@@ -32,6 +32,7 @@ import {
   DollarSign,
 } from "lucide-react";
 import { EmergencyRequestItem } from "@/models/EmergencySubmission";
+import { LeadSourceDetails } from "@/components/admin/lead-source";
 
 export function EmergencyDetailClient({ item: initialItem }: { item: EmergencyRequestItem }) {
   const router = useRouter();
@@ -555,6 +556,8 @@ export function EmergencyDetailClient({ item: initialItem }: { item: EmergencyRe
               </div>
             </div>
           </div>
+
+          <LeadSourceDetails source={item.leadSource} />
 
           {/* Dispatcher Internal Notes */}
           <div className="p-6 rounded-2xl bg-card border border-border shadow-sm space-y-4">

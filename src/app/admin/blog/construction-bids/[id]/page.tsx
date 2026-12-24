@@ -51,6 +51,7 @@ export default async function ConstructionBidDetailPage({
     unionRequirement: rawBid.unionRequirement || "",
     nightWeekendWork: rawBid.nightWeekendWork || "",
     uploadedDocuments: rawBid.uploadedDocuments || null,
+    leadSource: rawBid.leadSource || null,
     createdAt: rawBid.createdAt ? new Date(rawBid.createdAt).toISOString() : new Date().toISOString(),
   };
 
